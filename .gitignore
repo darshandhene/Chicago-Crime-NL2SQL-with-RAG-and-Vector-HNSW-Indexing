@@ -1,0 +1,28 @@
+# Environment variables (VERY important for API keys)
+
+.env
+*.duckdb
+*.csv
+*.parquet
+*.md
+# Python
+
+__pycache__/
+
+*.pyc
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# Mac system files
+
+.DS_Store
+
+# Virtual environment
+
+venv/
